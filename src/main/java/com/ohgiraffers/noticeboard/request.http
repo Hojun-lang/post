@@ -1,0 +1,17 @@
+### 1. ID로 특정 게시물 조회 (성공 예시: 1번 게시물)
+# @GetMapping("/{postId}")
+GET http://localhost:8080/noticeboard/findPostById/1
+Accept: application/json
+
+
+### 5. 새로운 게시물 등록
+# @PostMapping
+POST http://localhost:8080/noticeboard/create
+Content-Type: application/json
+Accept: application/json
+
+{
+  "writer": "호준이",
+  "title": "1번 게시물",
+  "content": "첫번째 게시물 내용"
+}
